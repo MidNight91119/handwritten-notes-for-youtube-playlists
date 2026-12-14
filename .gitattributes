@@ -1,0 +1,7 @@
+*.pdf binary
+*.png binary
+*.zip binary
+*.excalidraw -text -diff
+*.mjs text eol=lf
+*.md text eol=lf
+*.html text eol=lf
