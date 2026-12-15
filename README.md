@@ -1,15 +1,27 @@
 # Handwritten Notes for YouTube Playlists
 
-Visual revision notes for 44 videos across three playlists. Follow an example through the diagrams, predict the result, then cover the answers and try the practice page.
+Visual revision notes for 70 videos across five playlists. Follow an example through the diagrams, predict the result, then cover the answers and try the practice page.
 
-| Course | Videos | Handwritten notebook | Browse by lesson |
+| Course | Videos | Study materials | Browse by lesson |
 | --- | ---: | --- | --- |
-| [Neural networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) · 3Blue1Brown | 10 | [44 pages](neural-networks/Neural-Networks.pdf) | [10 lessons](neural-networks/README.md) |
+| [Neural networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) · 3Blue1Brown | 10 | [44 pages](neural-networks/Neural-Networks.pdf) | [10 boards and lesson PDFs](neural-networks/README.md) |
 | [Backend from First Principles](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1) · Sriniously | 31 | [177 pages](backend/Backend-Handwritten.pdf) | [31 lessons](backend/README.md) |
 | [General Audience](https://www.youtube.com/playlist?list=PLAqhIrjkxbuW9U8-vZ_s_cjKPT_FqRStI) · Andrej Karpathy | 3 | [30 pages](karpathy-llms/Handwritten.pdf) | [3 talks and crash course](karpathy-llms/README.md) |
+| [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) · 3Blue1Brown | 16 | [Editable boards](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/linear-algebra/Linear-Algebra-Boards.zip) | [16 lessons and examples](linear-algebra/README.md) |
+| [Neural Networks · Zero to Hero](https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ) · Andrej Karpathy | 10 | [Editable boards](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/zero-to-hero/Zero-to-Hero-Boards.zip) | [10 lessons and examples](zero-to-hero/README.md) |
 
 <a href="neural-networks/Neural-Networks.pdf"><img src="previews/neural-networks.png" alt="Neural network lesson showing how handwritten digits become inputs" width="48%"></a>
 <a href="backend/Backend-Handwritten.pdf"><img src="previews/backend.png" alt="Backend roadmap showing the steps in an HTTP booking request" width="48%"></a>
+
+## Editable lessons with Python
+
+Choose a course for its video index, worked diagrams, quizzes and answers. Each drawing covers one video. Each Python example runs with the standard library.
+
+| Course | Frames | Excalidraw download | Vault download |
+| --- | ---: | --- | --- |
+| [Neural networks](neural-networks/README.md) | 85 | [Boards and Python](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/neural-networks/Neural-Networks-Boards.zip) | [Obsidian](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/neural-networks/Neural-Networks-Obsidian.zip) |
+| [Essence of linear algebra](linear-algebra/README.md) | 125 | [Boards and Python](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/linear-algebra/Linear-Algebra-Boards.zip) | [Obsidian](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/linear-algebra/Linear-Algebra-Obsidian.zip) |
+| [Neural Networks · Zero to Hero](zero-to-hero/README.md) | 100 | [Boards and Python](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/zero-to-hero/Zero-to-Hero-Boards.zip) | [Obsidian](https://raw.githubusercontent.com/MidNight91119/handwritten-notes-for-youtube-playlists/main/zero-to-hero/Zero-to-Hero-Obsidian.zip) |
 
 ## Study large language models with Andrej Karpathy
 
@@ -28,4 +40,4 @@ Download the PDFs to use their bookmarks and clickable replay links. Each practi
 
 ## Sources and credits
 
-These independent study materials use original illustrations and practice examples based on the linked lessons. The videos belong to their respective creators. See the [neural networks playlist](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi), [backend playlist](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1) and [General Audience playlist](https://www.youtube.com/playlist?list=PLAqhIrjkxbuW9U8-vZ_s_cjKPT_FqRStI) for the original presentations. The handwritten pages use [Caveat](licenses/Caveat.txt) and [Kalam](licenses/Kalam.txt).
+These independent study materials use original illustrations and practice examples based on the linked lessons. The videos belong to their respective creators. Each course in the first table links to its original playlist. The handwritten pages use [Caveat](licenses/Caveat.txt) and [Kalam](licenses/Kalam.txt).
