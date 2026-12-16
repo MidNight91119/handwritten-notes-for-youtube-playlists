@@ -13,6 +13,14 @@ Visual revision notes for 70 videos across five playlists. Follow an example thr
 <a href="neural-networks/Neural-Networks.pdf"><img src="previews/neural-networks.png" alt="Neural network lesson showing how handwritten digits become inputs" width="48%"></a>
 <a href="backend/Backend-Handwritten.pdf"><img src="previews/backend.png" alt="Backend roadmap showing the steps in an HTTP booking request" width="48%"></a>
 
+## Standalone video · Complete AI Bootcamp
+
+[How language models work](ai-bootcamp/README.md) · Harkirat Singh
+
+[32-page handwritten notebook](ai-bootcamp/AI-Bootcamp-Language-Models.pdf) · [30 active recall cards](ai-bootcamp/Recall.md) · [Video at 1:31](https://www.youtube.com/watch?v=G-l9gNeaYY4&t=91s)
+
+Trace a next-token prediction from vectors through masked attention and the MLP. Try 18 MCQs, correct 12 common mistakes, then practise 12 interview questions. Start on page 30 to test yourself before reading.
+
 ## Editable lessons with Python
 
 Choose a course for its video index, worked diagrams, quizzes and answers. Each drawing covers one video. Each Python example runs with the standard library.
